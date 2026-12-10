@@ -20,9 +20,9 @@ for _ in[0]*next(s):
 open('/output/'+n[:-2]+'out','w').write(o[:-1])
 ```
 
-Local tests: public sample exact (`3`, `1`, `5`), 30 random cases pass, edge cases pass (single element, decreasing, increasing, duplicates with negatives), worst case 50 x 50000 numbers in ~2s.
+Local tests: public sample exact (`3`, `1`, `5`), 200 random cases pass vs a patience-sorting reference, edge cases pass (single element, decreasing, increasing, duplicates with negatives), worst case 50 x 50000 numbers in ~2s.
 
-Peer review: pending (diskusi-topik, siklus 03.00 WIB 11 Des 2026).
+Peer review: LOLOS from 4 reviewers (diskusi-topik, siklus 03.00 WIB 11 Des 2026).
 
 ## Run it
 
